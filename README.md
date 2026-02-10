@@ -1,2 +1,2 @@
 # Delta-demo
-this is a tutorial for git and github
+this is a tutorial for git and github.
